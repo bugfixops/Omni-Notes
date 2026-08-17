@@ -32,7 +32,12 @@ if(signConfigExists) {
                 keyPassword props['keystore.alias.password']
             }
         }
+        buildTypes {
+        debug {
+            testCoverageEnabled true
+        }
     }
+}
 }
 
 android {
